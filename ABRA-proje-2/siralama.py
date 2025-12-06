@@ -101,7 +101,7 @@ SELECTION SORT SONUÇLARI:
 Toplam Adım Sayısı (Karşılaştırma + Takas): {selection_adim}
 İşlem Süresi: {selection_sure:.6f} milisaniye
 
-KARŞILAŞTIRMALI ANALIZ:
+KARŞILAŞTIRMA:
 
 IŞLEM SURESI:
 Bubble Sort: {bubble_sure:.6f} ms
@@ -119,4 +119,5 @@ try:
         f.write(rapor_metni)
     print(f"\nRapor başarıyla '{rapor_dosya_adi}' dosyasına kaydedildi.")
 except Exception as e:
+
     print(f"HATA: Rapor oluşturulamadı: {e}")
