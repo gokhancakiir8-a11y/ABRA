@@ -1,0 +1,25 @@
+
+RAPOR:
+
+Giriş Dosyası: sayilar.txt
+Liste Boyutu: 10
+
+BUBBLE SORT SONUÇLARI:
+Toplam Adım Sayısı (Karşılaştırma + Takas): 69
+İşlem Süresi: 0.019000 milisaniye
+
+SELECTION SORT SONUÇLARI:
+Toplam Adım Sayısı (Karşılaştırma + Takas): 54
+İşlem Süresi: 0.007900 milisaniye
+
+KARŞILAŞTIRMALI ANALIZ:
+
+IŞLEM SURESI:
+Bubble Sort: 0.019000 ms
+Selection Sort: 0.007900 ms
+Sonuc: Selection Sort daha hızlıydı.
+
+ADIM SAYISI:
+Bubble Sort: 69 adim
+Selection Sort: 54 adim
+Sonuc: Selection Sort daha az adım kullandı.
