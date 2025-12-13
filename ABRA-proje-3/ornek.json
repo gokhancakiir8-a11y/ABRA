@@ -1,0 +1,14 @@
+[
+  {
+    "id": 1,
+    "baslik": "Atesten Gomlek",
+    "yazar": "Halilde Edip Adıvar",
+    "stok": 5
+  },
+  {
+    "id": 2,
+    "baslik": "Yaban",
+    "yazar": "Yakup Kadri Karaosmanoğlu",
+    "stok": 3
+  }
+]
